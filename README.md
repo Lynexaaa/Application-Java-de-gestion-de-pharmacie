@@ -1,14 +1,14 @@
-💊 Pharmacie — Application de gestion en Java
+ Pharmacie — Application de gestion en Java
 
 Une application Java conçue pour faciliter la gestion d'une pharmacie dans le cadre d'un projet de développement logiciel.
 
-📌 Présentation du projet
+Présentation du projet
 
 Pharmacie est un projet développé en Java dont l'objectif est de proposer une solution informatique pour la gestion d'une pharmacie.
 
 Ce projet permet de mettre en pratique les concepts fondamentaux de la programmation Java, l'organisation d'un projet logiciel et la conception d'une application.
 
-🎯 Objectifs
+ Objectifs
 Développer une application en Java.
 Organiser le code selon une structure claire et maintenable.
 Mettre en pratique les principes de la programmation orientée objet.
@@ -21,7 +21,7 @@ Gestion du code source : Git et GitHub
 Les technologies et bibliothèques exactes seront précisées après vérification du code source.
 
 
-🚀 Installation et exécution
+ Installation et exécution
 Prérequis
 Un JDK compatible avec le projet.
 IntelliJ IDEA ou un autre IDE compatible avec Java.
@@ -38,13 +38,11 @@ Vérifier que les bibliothèques du dossier lib/ sont correctement configurées.
 
 Repérer la classe principale contenant la méthode main, puis exécuter cette classe depuis l'IDE.
 
-🧩 Fonctionnalités
+ Fonctionnalités
 
 Les fonctionnalités seront documentées après analyse du code source afin de décrire précisément ce que l'application permet de faire.
 
-👨‍💻 Auteur
+ Auteur :Lynexaaa
 
-moeC4070
 
-GitHub : @moeC4070
-Projet : Projet-Java
+
